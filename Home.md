@@ -353,27 +353,34 @@ f(N)=N^b(logN)^c, 其中 a, b, c 都是常数,称 f(N) 为 g(N) 的**增长数�
 - 模拟系统: 事件的键即为发生的事件, 系统需要按时间顺序处理所有事件.
 - 任务调度: 键值对应的优先级决定了应该首先执行哪些任务.
 - 数值计算: 键值代表计算错误, 需要按照键值指定的顺序修正它们.
-- 排序: 通过插入一列元素然后一个个的删除其中最小的元素, 实现排序算法 (@See [堆排
-  序](https://github.com/unifreak/algs4-php/blob/master/algs/堆排序.php)).
+- 排序: 通过插入一列元素然后一个个的删除其中最小的元素, 实现排序算法.
 
 实现栈或是队列与实现优先队列的最大不同在于对性能的要求.
 
 初级实现: _插入_ 和 _删除最大元素_ 在最坏情况下需要 _线性_ 时间.
 
-- 可以选择使用_基于数组的下压栈_或者_基于链表的下压栈_
-- 可以选择使用_惰性方法_或者_积极方法_
+- 可以选择使用_基于数组的下压栈_或者_基于链表的下压栈_.
+- 可以选择使用_惰性方法_或者_积极方法_.
     + 惰性方法: 插入时和入栈操作一样. 删除时用类似选择排序的内循环交换最大元素和
-      边界元素, 然后删除
-    + 积极方法: 插入时就利用插入排序, 使栈保持有序. 删除时则和出栈操作一样
+      边界元素, 然后删除.
+    + 积极方法: 插入时就利用插入排序, 使栈保持有序. 删除时则和出栈操作一样.
 
 基于堆的实现: 对数级别.
 
-- @See [PQ](https://github.com/unifreak/algs4-php/blob/master/algs/PQ.php)
-    + MaxPQ
-    + MinPQ -> TopM
-    + IndexMinPQ -> Multiway
 
-**堆排序**: @See [HeapSort](https://github.com/unifreak/algs4-php/blob/master/algs/HeapSort.php).
+**堆排序** @See 
+
+- [HeapSort](https://github.com/unifreak/algs4-php/blob/master/algs/HeapSort.php)
+- [堆排序](https://github.com/unifreak/algs4-php/blob/master/algs/堆排序.php)
+
+**优先队列** @See
+
+- [PQ](https://github.com/unifreak/algs4-php/blob/master/algs/PQ.php)
+- [MaxPQ ](https://github.com/unifreak/algs4-php/blob/master/algs/MaxPQ.php)
+- [MinPQ ](https://github.com/unifreak/algs4-php/blob/master/algs/MinPQ.php) 
+- [TopM](https://github.com/unifreak/algs4-php/blob/master/algs/TopM.php)
+- [IndexMinPQ](https://github.com/unifreak/algs4-php/blob/master/algs/IndexMinPQ.php)
+- [Multiway](https://github.com/unifreak/algs4-php/blob/master/algs/Multiway.php)
 
 ## 应用
 
